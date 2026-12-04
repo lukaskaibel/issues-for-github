@@ -43,6 +43,11 @@ All notable changes to this project are recorded here. The format follows
 
 ### Changed
 
+- **A new app icon, in the colour you like.** The whole icon is now one issue card: a done mark and two lines, in
+  white on indigo, and in indigo on near black in dark mode. Settings (on iPhone and iPad, your account) offers it in
+  blue, teal, green, orange, pink, graphite and as indigo on white as well, and on the Mac in any colour you pick
+  under **Custom colour**: the app draws the icon in it for the Dock. The lifted card over a board of tiles is gone;
+  whoever had picked it on graphite keeps graphite.
 - **A single issue of an epic stands under the epic's name too.** On boards and in lists, an issue that is the only
   one of its epic in a column now stands under the epic's header as two or more do, instead of naming the epic next
   to its number, so cards are calmer at the top. The header over a single issue has no count and no arrow, and a click

@@ -164,6 +164,12 @@ struct SettingsView: View {
             LabeledContent(.appIconMac) {
                 VStack(alignment: .trailing, spacing: 8) {
                     iconGrid
+                    ColorPicker(selection: Binding(
+                        get: { Color(nsColor: CustomAppIcon.color(hex: model.appIconColor)) },
+                        set: { model.appIconColor = CustomAppIcon.hex(of: $0) }
+                    ), supportsOpacity: false) {
+                        Text(.appIconColour)
+                    }
                     Text(.appIconFootnote)
                         .font(.caption)
                         .foregroundStyle(.secondary)
@@ -220,15 +226,18 @@ struct SettingsView: View {
 
     /// Each of the icons, at most four to a row, named underneath.
     private var iconGrid: some View {
-        let perRow = min(AppIconChoice.allCases.count, 4)
+        let perRow = min(AppIconChoice.choices.count, 5)
         return LazyVGrid(columns: Array(repeating: GridItem(.fixed(62), spacing: 8), count: perRow), alignment: .leading, spacing: 10) {
-            ForEach(AppIconChoice.allCases) { choice in
+            ForEach(AppIconChoice.choices) { choice in
                 Button {
                     model.appIcon = choice
                 } label: {
                     VStack(spacing: 3) {
                         Group {
-                            if let image = choice.image(dark: colorScheme == .dark) {
+                            // The custom icon reads the model's colour, so it redraws while the colour changes.
+                            if let image = choice == .custom
+                                ? CustomAppIcon.image(hex: model.appIconColor, dark: colorScheme == .dark, pixels: 192)
+                                : choice.image(dark: colorScheme == .dark) {
                                 Image(nsImage: image).resizable().interpolation(.high)
                             } else {
                                 Color.gray.opacity(0.2)

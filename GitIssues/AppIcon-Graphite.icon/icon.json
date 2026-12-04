@@ -3,8 +3,8 @@
     {
       "value" : {
         "linear-gradient" : [
-          "srgb:0.29020,0.29412,0.33333,1.00000",
-          "srgb:0.14510,0.14902,0.17255,1.00000"
+          "srgb:0.33333,0.34118,0.37255,1.00000",
+          "srgb:0.16471,0.16863,0.18824,1.00000"
         ],
         "orientation" : {
           "start" : {
@@ -22,8 +22,8 @@
       "appearance" : "dark",
       "value" : {
         "linear-gradient" : [
-          "srgb:0.22745,0.23137,0.26667,1.00000",
-          "srgb:0.09412,0.09804,0.11373,1.00000"
+          "srgb:0.16471,0.17647,0.20784,1.00000",
+          "srgb:0.05882,0.06275,0.07451,1.00000"
         ],
         "orientation" : {
           "start" : {
@@ -43,44 +43,52 @@
       "layers" : [
         {
           "glass" : true,
-          "image-name" : "card.png",
-          "name" : "card"
+          "image-name-specializations" : [
+            {
+              "value" : "done-light.png"
+            },
+            {
+              "appearance" : "dark",
+              "value" : "done-dark.png"
+            }
+          ],
+          "name" : "done"
+        },
+        {
+          "glass" : true,
+          "image-name-specializations" : [
+            {
+              "value" : "title-light.png"
+            },
+            {
+              "appearance" : "dark",
+              "value" : "title-dark.png"
+            }
+          ],
+          "name" : "title"
+        },
+        {
+          "glass" : true,
+          "image-name-specializations" : [
+            {
+              "value" : "subtitle-light.png"
+            },
+            {
+              "appearance" : "dark",
+              "value" : "subtitle-dark.png"
+            }
+          ],
+          "name" : "subtitle"
         }
       ],
       "name" : "Card",
       "shadow" : {
-        "kind" : "layer-color",
-        "opacity" : 0.59999999999999998
+        "kind" : "neutral",
+        "opacity" : 0.34999999999999998
       },
       "translucency" : {
         "enabled" : false,
         "value" : 0.40000000000000002
-      }
-    },
-    {
-      "layers" : [
-        {
-          "glass" : false,
-          "image-name-specializations" : [
-            {
-              "value" : "tiles-light.png"
-            },
-            {
-              "appearance" : "dark",
-              "value" : "tiles-dark.png"
-            }
-          ],
-          "name" : "tiles"
-        }
-      ],
-      "name" : "Board",
-      "shadow" : {
-        "kind" : "none",
-        "opacity" : 0.5
-      },
-      "translucency" : {
-        "enabled" : false,
-        "value" : 0.5
       }
     }
   ],

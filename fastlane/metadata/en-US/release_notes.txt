@@ -19,4 +19,5 @@ Undo for what you do, GitHub's issue types on every issue, and the board comes t
 • Pick several sub-issues and change them at once; pickers offer what you chose last
 • Hide board columns or projects you don't need, on your device only
 • Markdown drawn as on GitHub while you write it, with alerts, formulas, footnotes and pictures; typing ** starts bold and ## a heading
+• A new app icon: one issue card in indigo, or in blue, teal, green, orange, pink, graphite or white; on the Mac in any colour you like
 • Fixed: a new issue always finds a repository, labels recoloured on GitHub change in the app, and many smaller things

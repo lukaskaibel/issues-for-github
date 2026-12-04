@@ -336,6 +336,16 @@ public final class AppModel {
         }
     }
 
+    #if os(macOS)
+    /// The colour of the icon the Mac draws for the Custom choice, as a hex code like "5B63D3". Changing it picks Custom.
+    var appIconColor: String = CustomAppIcon.hex {
+        didSet {
+            UserDefaults.standard.set(appIconColor, forKey: CustomAppIcon.defaultsKey)
+            if appIcon == .custom { appIcon.apply() } else { appIcon = .custom }
+        }
+    }
+    #endif
+
     // Back and forward, like a browser.
     var history: [Location] = []
     var historyIndex = -1

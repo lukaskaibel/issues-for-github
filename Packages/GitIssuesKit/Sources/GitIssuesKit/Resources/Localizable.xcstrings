@@ -4201,68 +4201,128 @@
         }
       }
     },
-    "appIconCard" : {
-      "comment" : "Name of an app icon, under a small picture of it in the Mac Settings and the iPhone and iPad account sheet. Every icon shows a card with a done mark, lifted off a board of faint tiles. Short: about 10 characters fit. This one, the app's own icon, is the card on a light page; a card as on a kanban board, not a payment card.",
+    "appIconColour" : {
+      "comment" : "Mac Settings: label of the colour well under the app icons. Picking a colour there draws the app icon in it and selects the Custom icon.",
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Karte"
+            "value" : "Eigene Farbe"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Card"
+            "value" : "Custom colour"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tarjeta"
+            "value" : "Color propio"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Carte"
+            "value" : "Couleur personnalisée"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "カード"
+            "value" : "カスタムカラー"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "카드"
+            "value" : "사용자 지정 색상"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cartão"
+            "value" : "Cor personalizada"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Карточка"
+            "value" : "Свой цвет"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "卡片"
+            "value" : "自定颜色"
+          }
+        }
+      }
+    },
+    "appIconCustom" : {
+      "comment" : "Name of an app icon, under a small picture of it in the Mac Settings. Every icon shows one issue card filling the square: a done mark and two lines of text, in one colour. Short: about 10 characters fit. This one is drawn in a colour the user picks below the icons.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigene"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Custom"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Propio"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Personnalisé"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カスタム"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용자 지정"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Personalizado"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Свой"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自定"
           }
         }
       }
     },
     "appIconFootnote" : {
-      "comment" : "Mac Settings: note under the choice of app icons. 'The first' is the card on its light page, the app's own icon.",
+      "comment" : "Mac Settings: note under the choice of app icons. 'The first' is indigo, the app's own icon.",
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
@@ -4322,7 +4382,7 @@
       }
     },
     "appIconGraphite" : {
-      "comment" : "Name of an app icon, under a small picture of it in the Mac Settings and the iPhone and iPad account sheet. Every icon shows a card with a done mark, lifted off a board of faint tiles. Short: about 10 characters fit. The card on a dark grey plate; the colour graphite.",
+      "comment" : "Name of an app icon, under a small picture of it in the Mac Settings and the iPhone and iPad account sheet. Every icon shows one issue card filling the square: a done mark and two lines of text, in one colour. Short: about 10 characters fit. The card in dark grey; the colour graphite.",
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
@@ -4382,7 +4442,7 @@
       }
     },
     "appIconIndigo" : {
-      "comment" : "Name of an app icon, under a small picture of it in the Mac Settings and the iPhone and iPad account sheet. Every icon shows a card with a done mark, lifted off a board of faint tiles. Short: about 10 characters fit. A white card on an indigo plate; the colour indigo.",
+      "comment" : "Name of an app icon, under a small picture of it in the Mac Settings and the iPhone and iPad account sheet. Every icon shows one issue card filling the square: a done mark and two lines of text, in one colour. Short: about 10 characters fit. The card in indigo, the app's own icon and accent colour.",
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
@@ -4497,6 +4557,126 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "App 图标"
+          }
+        }
+      }
+    },
+    "appIconTeal" : {
+      "comment" : "Name of an app icon, under a small picture of it in the Mac Settings and the iPhone and iPad account sheet. Every icon shows one issue card filling the square: a done mark and two lines of text, in one colour. Short: about 10 characters fit. The card in teal, a blue-green.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Türkis"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teal"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turquesa"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turquoise"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ティール"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "틸"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turquesa"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бирюзовый"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "蓝绿色"
+          }
+        }
+      }
+    },
+    "appIconWhite" : {
+      "comment" : "Name of an app icon, under a small picture of it in the Mac Settings and the iPhone and iPad account sheet. Every icon shows one issue card filling the square: a done mark and two lines of text, in one colour. Short: about 10 characters fit. A white card with indigo marks.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiß"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "White"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blanco"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blanc"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ホワイト"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "화이트"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Branco"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Белый"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "白色"
           }
         }
       }

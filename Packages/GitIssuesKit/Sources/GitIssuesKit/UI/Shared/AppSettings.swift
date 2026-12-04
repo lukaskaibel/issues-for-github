@@ -67,25 +67,47 @@ enum AppearanceSetting: String, CaseIterable, Identifiable {
     }
 }
 
-/// The icons the app can wear: a card lifted off a board, on its light page, on graphite or on indigo, each with a
-/// light and a dark look that follows the system. The card on its page is the app bundle's own icon.
+/// The icons the app can wear: one issue card filling the square, with a done mark and two lines, in one of several
+/// colours, each with a light and a dark look that follows the system. Indigo is the app bundle's own icon. On the Mac
+/// the icon can also be drawn in any colour (`custom`, see CustomAppIcon); iPhone and iPad only take built-in icons.
 enum AppIconChoice: String, CaseIterable, Identifiable {
-    case card
-    case graphite
     case indigo
+    case blue
+    case teal
+    case green
+    case orange
+    case pink
+    case graphite
+    case white
+    case custom
 
-    static let standard = AppIconChoice.card
-    /// Picks stored under earlier designs (the board, the pinboard's materials, "a", "e" and so on) no longer read, so
-    /// everyone else starts from the card.
+    static let standard = AppIconChoice.indigo
+    /// Picks stored under earlier designs (the lifted card, the board, the pinboard's materials and so on) no longer
+    /// read, so everyone else starts from indigo; "graphite" keeps its name.
     static let defaultsKey = "dockIcon"
 
     var id: String { rawValue }
 
+    /// The icons offered in Settings: every one on the Mac, the built-in ones on iPhone and iPad.
+    static var choices: [AppIconChoice] {
+        #if os(macOS)
+        allCases
+        #else
+        allCases.filter { $0 != .custom }
+        #endif
+    }
+
     var title: String {
         let name: LocalizedStringResource = switch self {
-        case .card: .appIconCard
-        case .graphite: .appIconGraphite
         case .indigo: .appIconIndigo
+        case .blue: .colourBlue
+        case .teal: .appIconTeal
+        case .green: .colourGreen
+        case .orange: .colourOrange
+        case .pink: .colourPink
+        case .graphite: .appIconGraphite
+        case .white: .appIconWhite
+        case .custom: .appIconCustom
         }
         return String(localized: name)
     }
@@ -94,6 +116,7 @@ enum AppIconChoice: String, CaseIterable, Identifiable {
     func image(dark: Bool) -> PlatformImage? {
         let resource = "icon-\(rawValue)-\(dark ? "dark" : "light")"
         #if os(macOS)
+        if self == .custom { return CustomAppIcon.image(hex: CustomAppIcon.hex, dark: dark) }
         return Bundle.module.image(forResource: resource)
         #else
         return UIImage(named: resource, in: .module, with: nil)
@@ -124,9 +147,15 @@ enum AppIconChoice: String, CaseIterable, Identifiable {
     /// Name of the alternate icon in the app bundle; nil is the app's own icon.
     var alternateIconName: String? {
         switch self {
-        case .card: nil
+        case .indigo: nil
+        case .blue: "AppIcon-Blue"
+        case .teal: "AppIcon-Teal"
+        case .green: "AppIcon-Green"
+        case .orange: "AppIcon-Orange"
+        case .pink: "AppIcon-Pink"
         case .graphite: "AppIcon-Graphite"
-        case .indigo: "AppIcon-Indigo"
+        case .white: "AppIcon-White"
+        case .custom: nil
         }
     }
 

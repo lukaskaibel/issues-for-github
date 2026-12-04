@@ -15,13 +15,13 @@ render() {
   swift Tools/pad-icon.swift "$work/full.png" "$3"
 }
 
-# Each icon, light and dark, under the name AppIconChoice uses: AppIcon.icon is the card, AppIcon-Graphite.icon the graphite one.
+# Each icon, light and dark, under the name AppIconChoice uses: AppIcon.icon is indigo, AppIcon-Graphite.icon graphite.
 rm -f "$resources"/icon-*.png
 for document in GitIssues/AppIcon*.icon; do
   name=$(basename "$document" .icon)
   name=${name#AppIcon}
   name=${name#-}
-  name=$(echo "${name:-card}" | tr '[:upper:]' '[:lower:]')
+  name=$(echo "${name:-indigo}" | tr '[:upper:]' '[:lower:]')
   render "$document" Default "$work/$name-light.png"
   render "$document" Dark "$work/$name-dark.png"
   for look in light dark; do
@@ -29,6 +29,6 @@ for document in GitIssues/AppIcon*.icon; do
   done
 done
 
-sips -z 256 256 "$work/card-light.png" --out Design/icon.png >/dev/null
-sips -z 256 256 "$work/card-dark.png" --out Design/icon-dark.png >/dev/null
+sips -z 256 256 "$work/indigo-light.png" --out Design/icon.png >/dev/null
+sips -z 256 256 "$work/indigo-dark.png" --out Design/icon-dark.png >/dev/null
 echo "Rendered the icons into $resources and Design/."

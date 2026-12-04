@@ -66,8 +66,8 @@ struct AccountSheet: View {
 
                 if UIApplication.shared.supportsAlternateIcons {
                     Section(.appIcon) {
-                        LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 0), count: min(AppIconChoice.allCases.count, 4)), spacing: 14) {
-                            ForEach(AppIconChoice.allCases) { choice in
+                        LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 0), count: min(AppIconChoice.choices.count, 4)), spacing: 14) {
+                            ForEach(AppIconChoice.choices) { choice in
                                 AppIconButton(choice: choice, selected: model.appIcon == choice) {
                                     model.appIcon = choice
                                 }

@@ -19,4 +19,5 @@ Widerrufen für alles, was du tust, GitHubs Issue-Typen an jedem Issue, und das 
 • Mehrere Sub-Issues auswählen und auf einmal ändern; die Auswahl bietet zuerst an, was du zuletzt gewählt hast
 • Board-Spalten oder Projekte ausblenden, die du nicht brauchst, nur auf deinem Gerät
 • Markdown wie auf GitHub, schon während du schreibst, mit Hinweisen, Formeln, Fußnoten und Bildern; tippst du **, beginnt Fett, mit ## eine Überschrift
+• Ein neues App-Symbol: eine Issue-Karte in Indigo oder in Blau, Türkis, Grün, Orange, Pink, Graphit oder Weiß; auf dem Mac in jeder Farbe, die du magst
 • Behoben: Ein neues Issue findet immer ein Repository, auf GitHub umgefärbte Labels ändern sich auch in der App, dazu viele kleinere Fehler

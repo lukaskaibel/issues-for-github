@@ -313,7 +313,7 @@ a { color: inherit; }
   filter: drop-shadow(0 calc(var(--ipad) * 0.025) calc(var(--ipad) * 0.035) var(--device-shadow));
 }
 
-/* A board's worth of empty tiles behind the devices, like the ones on the icon, fading out towards the edges. */
+/* A board's worth of empty tiles behind the devices, fading out towards the edges. */
 .tiles {
   position: absolute;
   inset: 0;

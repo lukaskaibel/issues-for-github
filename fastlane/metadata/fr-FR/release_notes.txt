@@ -19,4 +19,5 @@ Vous pouvez annuler ce que vous faites, chaque ticket affiche son type GitHub, e
 • Sélectionnez plusieurs sous-tickets et modifiez-les en bloc ; les sélecteurs proposent ce que vous avez choisi en dernier
 • Masquez les colonnes du tableau ou les projets dont vous n’avez pas besoin, sur votre appareil uniquement
 • Le Markdown s’affiche comme sur GitHub pendant que vous l’écrivez, avec les alertes, les formules, les notes de bas de page et les images ; taper ** passe en gras et ## crée un en-tête
+• Une nouvelle icône : une carte de ticket en indigo, ou en bleu, turquoise, vert, orange, rose, graphite ou blanc ; sur Mac, dans la couleur de votre choix
 • Corrigé : un nouveau ticket trouve toujours un dépôt, les étiquettes recolorées sur GitHub le sont aussi dans l’app, et bien d’autres petites corrections
