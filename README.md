@@ -227,8 +227,9 @@ the same list wherever issues are listed: in an issue's sub-issues and the issue
 sub-issue is indented as a whole, right of the line from its parent, and an epic's issues hang the same way under its
 name. The app follows the system appearance, or stays light or dark if you prefer.
 
-Its icon is a card with a done mark, lifted off a board of faint tiles. Settings (on iPhone and iPad, your account)
-offers it on its light page, on graphite or as a white card on indigo. Each follows light and dark mode.
+Its icon is one issue card filling the square: a done mark and two lines, white on indigo. Settings (on iPhone and
+iPad, your account) offers it in blue, teal, green, orange, pink, graphite or as indigo on white too, and on the Mac in
+any colour you pick, which the app draws for the Dock while it runs. Each follows light and dark mode.
 
 <img alt="The list grouped by status, half in the dark appearance and half in the light one" src="Design/screenshots/list-appearance.webp">
 

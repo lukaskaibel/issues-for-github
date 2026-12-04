@@ -1,0 +1,98 @@
+{
+  "fill-specializations" : [
+    {
+      "value" : {
+        "linear-gradient" : [
+          "srgb:1.00000,0.70196,0.25490,1.00000",
+          "srgb:0.96078,0.50980,0.04314,1.00000"
+        ],
+        "orientation" : {
+          "start" : {
+            "x" : 0.5,
+            "y" : 0
+          },
+          "stop" : {
+            "x" : 0.5,
+            "y" : 1
+          }
+        }
+      }
+    },
+    {
+      "appearance" : "dark",
+      "value" : {
+        "linear-gradient" : [
+          "srgb:0.16471,0.17647,0.20784,1.00000",
+          "srgb:0.05882,0.06275,0.07451,1.00000"
+        ],
+        "orientation" : {
+          "start" : {
+            "x" : 0.5,
+            "y" : 0
+          },
+          "stop" : {
+            "x" : 0.5,
+            "y" : 1
+          }
+        }
+      }
+    }
+  ],
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "glass" : true,
+          "image-name-specializations" : [
+            {
+              "value" : "done-light.png"
+            },
+            {
+              "appearance" : "dark",
+              "value" : "done-dark.png"
+            }
+          ],
+          "name" : "done"
+        },
+        {
+          "glass" : true,
+          "image-name-specializations" : [
+            {
+              "value" : "title-light.png"
+            },
+            {
+              "appearance" : "dark",
+              "value" : "title-dark.png"
+            }
+          ],
+          "name" : "title"
+        },
+        {
+          "glass" : true,
+          "image-name-specializations" : [
+            {
+              "value" : "subtitle-light.png"
+            },
+            {
+              "appearance" : "dark",
+              "value" : "subtitle-dark.png"
+            }
+          ],
+          "name" : "subtitle"
+        }
+      ],
+      "name" : "Card",
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.34999999999999998
+      },
+      "translucency" : {
+        "enabled" : false,
+        "value" : 0.40000000000000002
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "squares" : "shared"
+  }
+}
