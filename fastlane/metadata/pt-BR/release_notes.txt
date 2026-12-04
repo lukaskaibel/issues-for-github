@@ -19,4 +19,5 @@ Desfazer para tudo o que você faz, os tipos de issue do GitHub em todas as issu
 • Selecione várias sub-issues e altere todas de uma vez; os seletores oferecem o que você escolheu por último
 • Oculte as colunas do quadro ou os projetos de que você não precisa, apenas no seu dispositivo
 • Markdown exibido como no GitHub enquanto você escreve, com alertas, fórmulas, notas de rodapé e imagens; digitar ** inicia o negrito e ## um cabeçalho
+• Um novo ícone: um cartão de issue em índigo, ou em azul, turquesa, verde, laranja, rosa, grafite ou branco; no Mac, na cor que você quiser
 • Corrigido: uma nova issue sempre encontra um repositório, etiquetas que mudaram de cor no GitHub mudam também no app, e muitos detalhes menores

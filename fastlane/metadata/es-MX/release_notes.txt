@@ -19,4 +19,5 @@ Puedes deshacer lo que haces, cada incidencia muestra su tipo de GitHub y el tab
 • Selecciona varias subincidencias y cámbialas a la vez; los selectores te ofrecen lo último que elegiste
 • Oculta las columnas del tablero o los proyectos que no necesites, solo en tu dispositivo
 • Markdown que se ve como en GitHub mientras escribes, con alertas, fórmulas, notas al pie e imágenes; al escribir ** empieza la negrita, y con ## un encabezado
+• Un nuevo icono: una tarjeta de incidencia en índigo, o en azul, turquesa, verde, naranja, rosa, grafito o blanco; en la Mac, en el color que quieras
 • Corregido: una incidencia nueva siempre encuentra un repositorio, el nuevo color de una etiqueta en GitHub llega a la app, y muchos otros detalles
